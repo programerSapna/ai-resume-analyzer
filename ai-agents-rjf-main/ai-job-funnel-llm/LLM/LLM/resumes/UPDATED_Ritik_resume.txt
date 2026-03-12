@@ -1,0 +1,94 @@
+﻿## RITIK MAKWANA
+Pune, Maharashtra, India
+📞 +91 9373918658 | ✉️ [ritikmakwana114@gmail.com](mailto:ritikmakwana114@gmail.com)
+GitHub: [Link to GitHub Portfolio]
+---
+## PROFESSIONAL SUMMARY
+Robotics and AI postgraduate student pursuing an MCA in Artificial Intelligence and Data Science, with hands-on experience in robotics validation, ROS 2-based systems, real-time object detection, and tracking. Strong background in testing robotic pipelines, troubleshooting hardware–software integration issues, performance validation, and documentation. Experienced in Python/C++ programming, debugging ROS nodes, and working with real-time systems, seeking a Robotics Validation Intern role to support testing, validation, and on-site troubleshooting of robotic systems.
+---
+## TECHNICAL SKILLS
+
+Programming Languages:
+Python, C++, Java
+
+Robotics & Control:
+ROS 2, Motion Tracking, Object Detection & Tracking, Control Pipelines, Simulation-to-Real Validation
+
+Testing & Validation:
+System Testing, Functional Validation, Debugging, Root Cause Analysis (RCA), Test Documentation, Performance Evaluation
+
+AI / Computer Vision:
+YOLOv11, SORT, PyTorch, Model Optimization, Quantization
+
+Tools & Platforms:
+Docker, CUDA, Linux, Google Colab, GitHub, Power BI
+
+NLP / LLM (Basic Exposure):
+OpenAI API, Sentence-BERT, HuggingFace API, Ollama API
+
+Conceptual Knowledge:
+Fundamentals of Robotics, Mechanics & Physics (Motion, Kinematics), Basic Electronics Concepts, Sensors & Actuators (Theoretical)
+---
+## PROFESSIONAL EXPERIENCE
+
+### Research Assistant (Robotics & Computer Vision)
+
+DY Patil International University, Pune
+2024 – 2026 (Expected)
+
+ Designed, tested, and validated ROS 2-based robotic perception pipelines, focusing on real-time object detection and tracking in simulated and controlled environments.
+ Evaluated and optimized YOLOv11 models for vehicle detection and lane segmentation, reducing inference time by 15% while maintaining accuracy—supporting system performance validation.
+ Performed debugging and troubleshooting of ROS nodes, topics, and services to identify software and integration issues.
+ Developed test cases and validation reports to document performance metrics, system behavior, and observed failures.
+ Containerized robotic systems using Docker and CUDA, ensuring reproducible deployment and consistency across testing environments.
+  Collaborated with faculty and peers to analyze failures, perform root cause analysis (RCA), and implement corrective actions.
+
+---
+## PROJECT EXPERIENCE
+### Target Detection and Tracking – ROS 2
+2025
+ Designed and implemented an end-to-end ROS 2 pipeline for detection, pose estimation, re-identification, and tracking.
+ Tested system behavior under different configurations to validate robustness and real-time performance.
+ Created modular launch files and configurations to support system validation and repeatable testing.
+ Debugged message latency, synchronization, and tracking failures across multiple nodes.
+
+---
+### Vehicle Detection and Lane Segmentation using YOLOv11
+2024
+ Developed and validated a computer vision pipeline for vehicle detection and lane segmentation.
+ Conducted performance evaluation and optimization to meet real-time constraints.
+ Documented testing outcomes and model behavior for future improvements.
+
+---
+### Real-Time Object Tracking using SORT
+2024
+
+ Implemented and tested the SORT algorithm for real-time multi-object tracking.
+ Validated tracking accuracy and stability across varying scenarios.
+ Analyzed failure cases and tuning parameters to improve system reliability.
+
+---
+### Stock Prediction using Machine Learning Algorithms
+2023 – 2024
+ Built regression-based predictive models using historical data.
+ Focused on data validation, model evaluation, and performance reporting.
+
+---
+## EDUCATION
+### Master of Computer Applications (MCA) – Artificial Intelligence & Data Science
+DY Patil International University, Pune
+2024 – 2026
+ Coursework includes Robotics, Computer Vision, Machine Learning, Multi-Object Detection & Segmentation.
+
+### Bachelor of Commerce (B.Com)
+
+Garware College of Commerce, Pune
+2019 – 2024
+
+---
+## CERTIFICATIONS
+ OCI Data Science Professional – Oracle Cloud (2025)
+ OCI Generative AI – Oracle Cloud (2025)
+ Machine Learning Essentials (2025)
+ ROS 2 for Beginners – Python & C++ (2025)
+ Java Developer Certification (2023)

@@ -1,0 +1,34 @@
+{
+  "candidateProfile": {
+    "branch": "CSE",
+    "skills": ["Python", "SQL", "JavaScript"],
+    "interests": "Analytics, Backend Development",
+    "psychographics": "Curious, Logical, Problem Solver"
+  },
+  "recommendedRoles": [
+    {
+      "role": "Data Analyst",
+      "reason": "Strong alignment with analytical skills, IT background, and current market demand.",
+      "difficulty": "Easy",
+      "demand": "High"
+    },
+    {
+      "role": "Backend Developer",
+      "reason": "Logical thinking and backend interest match well with Java/Python skills.",
+      "difficulty": "Medium",
+      "demand": "High"
+    },
+    {
+      "role": "Cloud Engineer",
+      "reason": "Candidate shows interest in scalable systems and cloud architecture.",
+      "difficulty": "Hard",
+      "demand": "Medium"
+    },
+    {
+      "role": "AI/ML Engineer",
+      "reason": "Python and analytical skills are suitable for building AI/ML solutions.",
+      "difficulty": "Hard",
+      "demand": "High"
+    }
+  ]
+}

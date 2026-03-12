@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# FAISS database
+faiss_store/
+
+# Vector database
+vector_db_store/
+
+# Backup
+.git_backup/
+
+# OS files
+.DS_Store

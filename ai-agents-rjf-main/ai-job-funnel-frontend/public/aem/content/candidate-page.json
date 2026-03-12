@@ -1,0 +1,11 @@
+{
+  "title": "AI Job Role Identifier",
+  "description": "Discover the most suitable IT job roles based on your skills, interests, and market demand.",
+  "form": {
+    "branchLabel": "Branch",
+    "skillsLabel": "Skills",
+    "interestsLabel": "Interests",
+    "psychographicsLabel": "Learning Style",
+    "submitLabel": "Identify Job Role"
+  }
+}

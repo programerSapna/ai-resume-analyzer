@@ -1,0 +1,29 @@
+Description
+Job Title
+Robotics Validation Intern
+
+Location: Pune (On-site / Warehouse + Office)
+
+Roles & Responsibilities
+
+ Selection, evaluation and testing of appropriate control components
+ Troubleshoot issues, resolve problems, and create evaluation reports.
+ Participate in test processes and deliver results to necessary stakeholders with proper documentation. Provide technical support for product development teams as needed.
+ Travel to customer sites and collaborate with engineering and integration team members to troubleshoot and document existing systems.
+ Design and implement test frameworks for robotic systems.
+ This will involve control of the real hardware.
+ Perform RCAs with the service team and help in resolving on-site issues. Perform DFMEAs and Fishbone Diagrams.
+
+Requirements
+
+Experience with motion control equipment, material handling systems, or robotics.
+Strong understanding of software concepts and ability to quickly grasp new products and technologies with efficient debugging skills.
+Familiarity with ROS and programming experience (C, C++ or python).
+Familiarity with the fundamentals of mechanics and physics.
+Basic understanding of electronics concepts and fundamentals.
+
+Eligible Candidates
+
+Qualification: B-tech/BE or equivalent Degree
+
+Work Experience: 0-1 year

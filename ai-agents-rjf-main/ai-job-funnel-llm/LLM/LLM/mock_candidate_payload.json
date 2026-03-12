@@ -1,0 +1,25 @@
+{
+    "candidate_details": {
+        "first_name": "Ritik",
+        "last_name": "Makwana",
+        "email": "Ritikmak@example.com",
+        "phone": "+91-1234567890",
+        "location": "Surat, Gujarat",
+        "linkedin_url": "https://www.linkedin.com/",
+        "github_url": "https://github.com/",
+        "expected_salary": 140000,
+        "currency": "INR"
+    },
+    "job_description_upload": {
+        "file_name": "Senior_ML_Engineer_JD.txt",
+        "file_size_bytes": 1024,
+        "file_type": "text/plain",
+        "content": "We are looking for a Senior Machine Learning Engineer to join our AI infrastructure team.\n\nResponsibilities:\n- Design and deploy scalable ML models.\n- Optimize inference pipelines for low latency.\n- Collaborate with data scientists on model architecture.\n\nRequirements:\n- 5+ years of experience in Python and PyTorch/TensorFlow.\n- Experience with Kubernetes and Docker.\n- Strong understanding of distributed systems.\n- BS/MS in Computer Science or related field."
+    },
+    "resume_upload": {
+        "file_name": "Ritik_Makwana_Resume.pdf",
+        "file_size_bytes": 45056,
+        "file_type": "application/pdf",
+        "parsed_text": "RITIK MAKWANA\nSoftware Engineer | ML Enthusiast\n\nEXPERIENCE\n\nTech Solutions Inc. - Senior Software Engineer\n2020 - Present\n- Led migration of monolithic backend to microservices using Python and Go.\n- Implemented real-time fraud detection system using Scikit-Learn and Redis.\n- Mentored 3 junior developers.\n\nCyberDyne Systems - Software Developer\n2017 - 2020\n- Developed automated testing framework reducing bug rate by 40%.\n- Worked on embedded systems for robotic arm control.\n\nSKILLS\n- Python, C++, Go, Java\n- TensorFlow, PyTorch, Scikit-Learn\n- Docker, Kubernetes, AWS\n\nEDUCATION\n- BS Computer Science, University of California"
+    }
+}
