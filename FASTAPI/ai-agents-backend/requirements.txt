@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+email-validator
+pydantic[email]
+python-jose
+authlib
+httpx

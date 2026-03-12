@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Candidate Evaluation</title>
+</head>
+<body>
+
+<h2>Candidate Evaluation</h2>
+
+<button onclick="evaluateCandidate()">Evaluate Candidate</button>
+
+<pre id="output">Waiting...</pre>
+
+<h2>Login</h2>
+<input id="email" placeholder="Email"><br><br>
+<input id="password" type="password" placeholder="Password"><br><br>
+<button onclick="login()">Login</button>
+
+<pre id="output1"></pre>
+
+<button onclick="loginWithGoogle()">Login with Google</button>
+<!-- <h3>Token Response</h3>
+<pre id="output">Not logged in</pre> -->
+
+<h3>Login with Email OTP</h3>
+
+<input id="email" placeholder="Email"><br><br>
+<button onclick="sendOtp()">Send OTP</button><br><br>
+
+<input id="otp" placeholder="Enter OTP"><br><br>
+<button onclick="verifyOtp()">Verify OTP</button>
+<pre id="otpResult"></pre>
+
+<h3>Login with Mobile OTP</h3>
+
+<input id="mobile" placeholder="Mobile Number"><br><br>
+<button onclick="sendMobileOtp()">Send OTP</button><br><br>
+
+<input id="mobileOtp" placeholder="Enter OTP"><br><br>
+<button onclick="verifyMobileOtp()">Verify OTP</button>
+
+<pre id="mobileResult"></pre>
+
+<script>
+async function evaluateCandidate() {
+  try {
+    //Fetch mock JSON from backend
+    const jsonRes = await fetch("http://127.0.0.1:8000/mock-candidate",{
+      cache: "no-store"
+    });
+    const payload = await jsonRes.json();
+
+    //Send JSON to evaluation API
+    const apiRes = await fetch("http://127.0.0.1:8000/evaluate-candidate", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(payload),
+      cache: "no-store"  
+    });
+
+    const result = await apiRes.json();
+
+    document.getElementById("output").innerText =
+      JSON.stringify(result, null, 2);
+
+  } catch (err) {
+    document.getElementById("output").innerText =
+      "Error: " + err.message;
+  }
+}
+
+let token = "";
+
+async function login() {
+  const form = new URLSearchParams();
+  form.append("username", document.getElementById("email").value);
+  form.append("password", document.getElementById("password").value);
+
+  const res = await fetch("http://127.0.0.1:8000/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: form
+  });
+
+  const data = await res.json();
+  token = data.access_token;
+
+  fetchData();
+}
+
+async function fetchData() {
+  const res = await fetch("http://127.0.0.1:8000/candidate-details", {
+    headers: {
+      "Authorization": "Bearer " + token
+    }
+  });
+
+  const data = await res.json();
+  document.getElementById("output1").innerText =
+    JSON.stringify(data, null, 2);
+}
+
+function loginWithGoogle() {
+window.location.href = "http://127.0.0.1:8000/auth/google/login";
+}
+const params = new URLSearchParams(window.location.search);
+const googleToken = params.get("token");
+
+if (googleToken) {
+  document.getElementById("tokenOutput").innerText =
+    "Google Login Token:\n" + googleToken;
+}
+
+async function sendOtp() {
+  const email = document.getElementById("email").value;
+
+  if (!email) {
+    alert(" Please enter email");
+    return;
+  }
+
+  const res = await fetch("http://127.0.0.1:8000/auth/send-otp", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ email })
+  });
+
+  const data = await res.json();
+
+  if (!res.ok) {
+    alert("Failed to send OTP");
+    document.getElementById("otpResult").innerText =
+      JSON.stringify(data, null, 2);
+    return;
+  }
+
+  alert(" OTP sent to your email");
+  document.getElementById("otpResult").innerText =
+    JSON.stringify(data, null, 2);
+}
+
+async function verifyOtp() {
+  const email = document.getElementById("email").value;
+  const otp = document.getElementById("otp").value;
+
+  if (!email || !otp) {
+    alert(" Email and OTP required");
+    return;
+  }
+
+  const res = await fetch("http://127.0.0.1:8000/auth/verify-otp", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ email, otp })
+  });
+
+  const data = await res.json();
+  
+
+  
+  if (!res.ok) {
+    alert(" Invalid or Expired OTP");
+    document.getElementById("otpResult").innerText =
+      JSON.stringify(data, null, 2);
+    return;
+  }
+
+  alert(" OTP Verified Successfully");
+  window.location.href = "http://127.0.0.1:8000/hello";
+}
+
+async function sendMobileOtp() {
+  const mobile = document.getElementById("mobile").value;
+
+  const res = await fetch("http://127.0.0.1:8000/auth/send-mobile-otp", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({ mobile })
+  });
+
+  alert("OTP sent to mobile");
+}
+
+async function verifyMobileOtp() {
+  const mobile = document.getElementById("mobile").value;
+  const otp = document.getElementById("mobileOtp").value;
+
+  const res = await fetch("http://127.0.0.1:8000/auth/verify-mobile-otp", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({ mobile, otp })
+  });
+
+  const data = await res.json();
+
+  if (data.success) {
+    window.location.href = "http://127.0.0.1:8000/hello";
+  } else {
+    alert("Invalid OTP");
+  }
+}
+
+</script>
+
+</body>
+</html>
